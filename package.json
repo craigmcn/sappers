@@ -43,7 +43,7 @@
     "eslint-plugin-jsx-a11y": "^6",
     "eslint-plugin-react-hooks": "^7",
     "fake-indexeddb": "^6",
-    "happy-dom": "^20",
+    "happy-dom": "^21",
     "husky": "^9",
     "prettier": "^3",
     "typescript": "~6.0.2",
@@ -53,5 +53,8 @@
     "vitest": "^4",
     "vitest-axe": "1.0.0-pre.5"
   },
-  "packageManager": "yarn@4.14.1"
+  "packageManager": "yarn@4.14.1",
+  "resolutions": {
+    "glob@npm:^11.0.1": "^14.0.7"
+  }
 }
