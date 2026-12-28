@@ -16,7 +16,7 @@ usability review and open follow-ups (tracked as GitHub issues):
 ## Commands
 
 ```bash
-yarn dev             # dev server (http://localhost:3150)
+yarn dev             # dev server (http://localhost:3190)
 yarn build           # production build → dist/
 yarn build:netlify   # dual build: netlify/ (root) + netlify/sappers/ (craigmcn.com/sappers)
 yarn test            # vitest watch mode

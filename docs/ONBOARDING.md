@@ -12,7 +12,7 @@ Sappers is Minesweeper. You click cells to reveal them; numbers tell you how
 many mines are hiding in the 8 cells around you; you flag cells you think
 are mines; you win by revealing every non-mine cell. If you'd like to play
 it once before reading code, run `yarn dev` and open
-http://localhost:3150 — five minutes of play will make the rest of this
+http://localhost:3190 — five minutes of play will make the rest of this
 doc click into place much faster.
 
 The one non-obvious rule worth knowing up front: **your first click can

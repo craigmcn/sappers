@@ -7,7 +7,7 @@ export default defineConfig({
   retries: process.env.CI ? 2 : 0,
   reporter: "html",
   use: {
-    baseURL: "http://localhost:3150",
+    baseURL: "http://localhost:3190",
     trace: "on-first-retry",
   },
   projects: [
@@ -18,7 +18,7 @@ export default defineConfig({
   ],
   webServer: {
     command: "yarn dev",
-    url: "http://localhost:3150",
+    url: "http://localhost:3190",
     reuseExistingServer: !process.env.CI,
   },
 });
