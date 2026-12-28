@@ -7,7 +7,7 @@ export default defineConfig({
   base: "./",
   plugins: [react(), pwaPlugin()],
   server: {
-    port: 3150,
+    port: 3190,
   },
   test: {
     environment: "happy-dom",

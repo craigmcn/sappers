@@ -30,7 +30,7 @@ and timer are in the header; a win or loss shows as an overlay with a
 ## Commands
 
 ```bash
-yarn dev             # dev server (http://localhost:3150)
+yarn dev             # dev server (http://localhost:3190)
 yarn build           # production build → dist/
 yarn build:netlify   # dual build: netlify/ (root) + netlify/sappers/ (craigmcn.com/sappers)
 yarn test            # vitest watch mode
